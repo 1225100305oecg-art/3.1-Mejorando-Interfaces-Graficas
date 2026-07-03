@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="utng.gtid232.PrimaryController"
+      alignment="CENTER"
+      spacing="15">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <children>
+
+        <Label text="MENÚ DE EJERCICIOS"/>
+
+        <Button text="Dashboard Cloud"
+                prefWidth="220"
+                onAction="#abrirDashboard"/>
+
+        <Button text="Football App"
+                prefWidth="220"
+                onAction="#abrirFootball"/>
+
+        <Button text="Llamada"
+                prefWidth="220"
+                onAction="#abrirLlamada"/>
+
+        <Button text="Speak"
+                prefWidth="220"
+                onAction="#abrirSpeak"/>
+
+        <Button text="Video Call"
+                prefWidth="220"
+                onAction="#abrirVideoCall"/>
+
+    </children>
+
+</VBox>

@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+
+<AnchorPane prefHeight="550.0" prefWidth="900.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <VBox prefHeight="550.0" prefWidth="250.0" spacing="15.0" style="-fx-padding: 15;">
+         <children>
+            <VBox prefHeight="150.0" prefWidth="220.0" style="-fx-background-color: #D97777; -fx-background-radius: 18; -fx-padding: 15;">
+               <children>
+                  <HBox alignment="CENTER_LEFT" spacing="5.0">
+                     <children>
+                        <Label style="-fx-font-weight: bold;" text="←" textFill="WHITE" />
+                        <Label style="-fx-font-size: 11px; -fx-font-weight: bold;" text="UEFA Champions League" textFill="WHITE" />
+                        <Region HBox.hgrow="ALWAYS" />
+                        <Label style="-fx-font-size: 10px;" text="• Live" textFill="#4ADE80" />
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" prefHeight="80.0" spacing="15.0">
+                     <children>
+                        <VBox alignment="CENTER" spacing="4.0">
+                           <children>
+                              <ImageView fitHeight="32.0" fitWidth="32.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="16.0" centerY="16.0" radius="16.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/FCBarcelona.png" />
+                                 </image>
+                              </ImageView>
+                              <Label style="-fx-font-size: 9px;" text="FC Barcelona" textFill="WHITE" />
+                           </children>
+                        </VBox>
+                        <Label style="-fx-font-size: 20px; -fx-font-weight: bold;" text="3 - 0" textFill="WHITE" />
+                        <VBox alignment="CENTER" spacing="4.0">
+                           <children>
+                              <ImageView fitHeight="32.0" fitWidth="32.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="16.0" centerY="16.0" radius="16.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Getafe.png" />
+                                 </image>
+                              </ImageView>
+                              <Label style="-fx-font-size: 9px;" text="Getafe" textFill="WHITE" />
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+                  <Label alignment="CENTER" prefWidth="220.0" style="-fx-font-size: 10px;" text="85'" textFill="WHITE" />
+               </children>
+            </VBox>
+            <VBox alignment="TOP_CENTER" prefHeight="220.0" prefWidth="220.0" style="-fx-padding: 10 5 10 5;">
+               <children>
+                  <Label style="-fx-font-weight: bold; -fx-font-size: 12px; -fx-padding: 0 0 10 0;" text="Match Details" textFill="#1F2937" />
+                  <GridPane vgap="6.0">
+                    <columnConstraints>
+                      <ColumnConstraints halignment="LEFT" hgrow="SOMETIMES" minWidth="10.0" prefWidth="40.0" />
+                      <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints halignment="RIGHT" hgrow="SOMETIMES" minWidth="10.0" prefWidth="40.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                      <RowConstraints minHeight="10.0" prefHeight="20.0" vgrow="SOMETIMES" />
+                      <RowConstraints minHeight="10.0" prefHeight="20.0" vgrow="SOMETIMES" />
+                      <RowConstraints minHeight="10.0" prefHeight="20.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="20.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="20.0" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                     <children>
+                        <Label style="-fx-font-weight: bold;" text="12" textFill="#1F2937" />
+                        <Label style="-fx-font-size: 11px;" text="Shooting" textFill="#9CA3AF" GridPane.columnIndex="1" />
+                        <Label style="-fx-font-weight: bold;" text="8" textFill="#1F2937" GridPane.columnIndex="2" />
+                        <Label style="-fx-font-weight: bold;" text="29" textFill="#1F2937" GridPane.rowIndex="1" />
+                        <Label style="-fx-font-size: 11px;" text="Attacks" textFill="#9CA3AF" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                        <Label style="-fx-font-weight: bold;" text="20" textFill="#1F2937" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+                        <Label style="-fx-font-weight: bold;" text="60" textFill="#1F2937" GridPane.rowIndex="2" />
+                        <Label style="-fx-font-size: 11px;" text="Possesion" textFill="#9CA3AF" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                        <Label style="-fx-font-weight: bold;" text="40" textFill="#1F2937" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+                        <Label style="-fx-font-weight: bold;" text="3" textFill="#1F2937" GridPane.rowIndex="3" />
+                        <Label style="-fx-font-size: 11px;" text="Yellow Cards" textFill="#9CA3AF" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                        <Label style="-fx-font-weight: bold;" text="1" textFill="#1F2937" GridPane.columnIndex="2" GridPane.rowIndex="3" />
+                        <Label style="-fx-font-weight: bold;" text="8" textFill="#1F2937" GridPane.rowIndex="4" />
+                        <Label style="-fx-font-size: 11px;" text="Corners" textFill="#9CA3AF" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                        <Label style="-fx-font-weight: bold;" text="3" textFill="#1F2937" GridPane.columnIndex="2" GridPane.rowIndex="4" />
+                     </children>
+                  </GridPane>
+               </children>
+            </VBox>
+            <VBox prefHeight="110.0" prefWidth="220.0" style="-fx-background-color: #D97777; -fx-background-radius: 18; -fx-padding: 10; -fx-alignment: top-center;">
+               <children>
+                  <Label style="-fx-font-weight: bold; -fx-font-size: 11px;" text="Head To Head" textFill="WHITE" />
+                  <HBox alignment="CENTER" prefHeight="60.0" spacing="20.0" style="-fx-padding: 10 0 0 0;">
+                     <children>
+                        <VBox alignment="CENTER"><children><Label style="-fx-font-size: 9px;" text="Win" textFill="WHITE" /><Label style="-fx-font-weight: bold;" text="22" textFill="WHITE" /></children></VBox>
+                        <VBox alignment="CENTER"><children><Label style="-fx-font-size: 9px;" text="Draw" textFill="WHITE" /><Label style="-fx-font-weight: bold;" text="4" textFill="WHITE" /></children></VBox>
+                        <VBox alignment="CENTER"><children><Label style="-fx-font-size: 9px;" text="Loss" textFill="WHITE" /><Label style="-fx-font-weight: bold;" text="6" textFill="WHITE" /></children></VBox>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+      <VBox layoutX="250.0" prefHeight="550.0" prefWidth="650.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="250.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <HBox prefHeight="40.0" prefWidth="650.0" style="-fx-background-color: #D97777;">
+               <children>
+                  <Button prefHeight="40.0" prefWidth="110.0" style="-fx-background-color: #B85C5C; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 0;" text="LINEUP" />
+                  <Button prefHeight="40.0" prefWidth="110.0" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-background-radius: 0;" text="STATS" />
+                  <Button prefHeight="40.0" prefWidth="110.0" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-background-radius: 0;" text="MATCH FACT" />
+                  <Button prefHeight="40.0" prefWidth="110.0" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-background-radius: 0;" text="TABLE" />
+                  <Button prefHeight="40.0" prefWidth="110.0" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-background-radius: 0;" text="NEWS" />
+               </children>
+            </HBox>
+            <AnchorPane prefHeight="510.0" prefWidth="650.0" style="-fx-background-color: #F9FAFB;" VBox.vgrow="ALWAYS">
+               <children>
+                  <HBox alignment="CENTER" layoutX="225.0" layoutY="20.0" prefHeight="45.0" prefWidth="200.0" spacing="8.0" style="-fx-background-color: #D97777; -fx-background-radius: 12; -fx-padding: 5 15 5 15;">
+                     <children>
+                        <ImageView fitHeight="28.0" fitWidth="28.0" pickOnBounds="true" preserveRatio="true">
+                           <clip>
+                              <Circle centerX="14.0" centerY="14.0" radius="14.0" />
+                           </clip>
+                           <image>
+                              <Image url="@../Imagenes/Ronald.jpg" />
+                           </image>
+                        </ImageView>
+                        <VBox alignment="CENTER_LEFT">
+                           <children>
+                              <Label style="-fx-font-weight: bold; -fx-font-size: 11px;" text="Ronald Koeman" textFill="WHITE" />
+                              <Label style="-fx-font-size: 9px;" text="Coach" textFill="#FFE4E4" />
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+                  <Pane layoutX="100.0" layoutY="80.0" prefHeight="400.0" prefWidth="450.0" style="-fx-background-color: white; -fx-border-color: #E5E7EB; -fx-border-radius: 8; -fx-background-radius: 8;">
+                     <children>
+                        <VBox alignment="CENTER" layoutX="185.0" layoutY="20.0" spacing="2.0">
+                           <children>
+                              <ImageView fitHeight="28.0" fitWidth="28.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="14.0" centerY="14.0" radius="14.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Griezmann.jpg" />
+                                 </image>
+                              </ImageView>
+                              <Label style="-fx-font-size: 9px;" text="Griezmann" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER" layoutX="75.0" layoutY="110.0" spacing="2.0">
+                           <children>
+                              <ImageView fitHeight="28.0" fitWidth="28.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="14.0" centerY="14.0" radius="14.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Pedri.jpg" />
+                                 </image>
+                              </ImageView>
+                              <Label style="-fx-font-size: 9px;" text="Pedri" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER" layoutX="195.0" layoutY="110.0" spacing="2.0">
+                           <children>
+                              <ImageView fitHeight="28.0" fitWidth="28.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="14.0" centerY="14.0" radius="14.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Messi.jpg" />
+                                 </image>
+                              </ImageView>
+                              <Label style="-fx-font-size: 9px; -fx-font-weight: bold;" text="Messi" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER" layoutX="315.0" layoutY="110.0" spacing="2.0">
+                           <children>
+                              <ImageView fitHeight="28.0" fitWidth="28.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="14.0" centerY="14.0" radius="14.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Dembele.png" />
+                                 </image>
+                              </ImageView>
+                              <Label style="-fx-font-size: 9px;" text="Dembélé" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER" layoutX="135.0" layoutY="200.0" spacing="2.0">
+                           <children>
+                              <ImageView fitHeight="28.0" fitWidth="28.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="14.0" centerY="14.0" radius="14.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Jong.jpg" />
+                                 </image>
+                              </ImageView>
+                              <Label style="-fx-font-size: 9px;" text="F. de Jong" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER" layoutX="265.0" layoutY="200.0" spacing="2.0">
+                           <children>
+                              <ImageView fitHeight="28.0" fitWidth="28.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="14.0" centerY="14.0" radius="14.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Pjanic.jpg" />
+                                 </image>
+                              </ImageView>
+                              <Label style="-fx-font-size: 9px;" text="Pjanic" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER" layoutX="25.0" layoutY="290.0" spacing="2.0">
+                           <children>
+                              <ImageView fitHeight="28.0" fitWidth="28.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="14.0" centerY="14.0" radius="14.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Jordi%20Alba.jpg" />
+                                 </image>
+                              </ImageView>
+                              <Label style="-fx-font-size: 9px;" text="Jordi Alba" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER" layoutX="135.0" layoutY="290.0" spacing="2.0">
+                           <children>
+                              <ImageView fitHeight="28.0" fitWidth="28.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="14.0" centerY="14.0" radius="14.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Lenglet.png" />
+                                 </image>
+                              </ImageView>
+                              <Label style="-fx-font-size: 9px;" text="Lenglet" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER" layoutX="245.0" layoutY="290.0" spacing="2.0">
+                           <children>
+                              <ImageView fitHeight="28.0" fitWidth="28.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="14.0" centerY="14.0" radius="14.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Araujo.jpg" />
+                                 </image>
+                              </ImageView>
+                              <Label style="-fx-font-size: 9px;" text="Araujo" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER" layoutX="355.0" layoutY="290.0" spacing="2.0">
+                           <children>
+                              <ImageView fitHeight="28.0" fitWidth="28.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="14.0" centerY="14.0" radius="14.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Roberto.png" />
+                                 </image>
+                              </ImageView>
+                              <Label style="-fx-font-size: 9px;" text="S. Roberto" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER" layoutX="197.0" layoutY="345.0" spacing="2.0">
+                           <children>
+                              <ImageView fitHeight="24.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="12.0" centerY="12.0" radius="12.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Ter%20Stegen.jpg" />
+                                 </image>
+                              </ImageView>
+                              <Label style="-fx-font-size: 9px;" text="Ter Stegen" />
+                           </children>
+                        </VBox>
+                        <ImageView fitHeight="28.0" fitWidth="28.0" layoutX="195.0" layoutY="76.0" pickOnBounds="true" preserveRatio="true">
+                           <clip>
+                              <Circle centerX="14.0" centerY="14.0" radius="14.0" />
+                           </clip>
+                           <image>
+                              <Image url="@../Imagenes/nueve.png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                  </Pane>
+               </children>
+            </AnchorPane>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

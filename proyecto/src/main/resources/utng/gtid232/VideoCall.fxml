@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+
+<AnchorPane prefHeight="550.0" prefWidth="800.0" style="-fx-background-color: #1E222B;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <HBox prefHeight="550.0" prefWidth="800.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <VBox alignment="TOP_CENTER" prefHeight="550.0" prefWidth="60.0" spacing="25.0" style="-fx-background-color: #161920; -fx-padding: 20 0 20 0;">
+               <children>
+                  <Button style="-fx-background-color: transparent; -fx-text-fill: #A0AEC0; -fx-font-size: 18px;" text="🏠" />
+                  <Button style="-fx-background-color: transparent; -fx-text-fill: #A0AEC0; -fx-font-size: 18px;" text="💬" />
+                  <Button style="-fx-background-color: transparent; -fx-text-fill: #A0AEC0; -fx-font-size: 18px;" text="📊" />
+                  <Button maxHeight="35.0" maxWidth="35.0" minHeight="35.0" minWidth="35.0" style="-fx-background-color: #0E9F6E; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 8;" text="📹" />
+                  <Region VBox.vgrow="ALWAYS" />
+                  <Button style="-fx-background-color: transparent; -fx-text-fill: #A0AEC0; -fx-font-size: 18px;" text="🚪" />
+               </children>
+            </VBox>
+            <VBox prefHeight="550.0" prefWidth="500.0" spacing="10.0" style="-fx-padding: 15;" HBox.hgrow="ALWAYS">
+               <children>
+                  <HBox alignment="CENTER" prefWidth="470.0">
+                     <children>
+                        <HBox spacing="8.0">
+                           <children>
+                              <Button style="-fx-background-color: transparent; -fx-text-fill: #718096; -fx-font-size: 10px;" text="◀" />
+                              <Button style="-fx-background-color: transparent; -fx-text-fill: #718096; -fx-font-size: 10px;" text="▶" />
+                           </children>
+                        </HBox>
+                        <Region HBox.hgrow="ALWAYS" />
+                        <VBox alignment="CENTER">
+                           <children>
+                              <Label style="-fx-font-size: 10px;" text="Time Left" textFill="#718096" />
+                              <Label style="-fx-font-weight: bold; -fx-font-size: 12px;" text="55:00" textFill="WHITE" />
+                           </children>
+                        </VBox>
+                        <Region HBox.hgrow="ALWAYS" />
+                     </children>
+                  </HBox>
+                  <VBox spacing="8.0">
+                     <children>
+                        <Label style="-fx-font-weight: bold; -fx-font-size: 12px;" text="Participants in meeting" textFill="WHITE" />
+                        <HBox spacing="8.0">
+                           <children>
+                              <ImageView fitHeight="26.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="13.0" centerY="13.0" radius="13.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Cara1.jpg" />
+                                 </image>
+                              </ImageView>
+                              <ImageView fitHeight="26.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="13.0" centerY="13.0" radius="13.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Cara2.jpg" />
+                                 </image>
+                              </ImageView>
+                              <ImageView fitHeight="26.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="13.0" centerY="13.0" radius="13.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Ter%20Stegen.jpg" />
+                                 </image>
+                              </ImageView>
+                              <ImageView fitHeight="26.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="13.0" centerY="13.0" radius="13.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Cara4.jpg" />
+                                 </image>
+                              </ImageView>
+                              <ImageView fitHeight="26.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="13.0" centerY="13.0" radius="13.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Cara5.jpg" />
+                                 </image>
+                              </ImageView>
+                              <ImageView fitHeight="26.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="13.0" centerY="13.0" radius="13.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Messi.jpg" />
+                                 </image>
+                              </ImageView>
+                              <ImageView fitHeight="26.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
+                                 <clip>
+                                    <Circle centerX="13.0" centerY="13.0" radius="13.0" />
+                                 </clip>
+                                 <image>
+                                    <Image url="@../Imagenes/Cara7.jpg" />
+                                 </image>
+                              </ImageView>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+                  <AnchorPane prefHeight="380.0" prefWidth="470.0" style="-fx-background-color: #12141A; -fx-background-radius: 12;" VBox.vgrow="ALWAYS">
+                     <children>
+                        <HBox alignment="CENTER" layoutX="195.0" layoutY="15.0" prefHeight="24.0" prefWidth="80.0" spacing="4.0" style="-fx-background-color: #1E222B; -fx-background-radius: 6;">
+                           <children>
+                              <Label style="-fx-font-size: 10px;" text="⏱" textFill="#A0AEC0" />
+                              <Label style="-fx-font-size: 11px; -fx-font-weight: bold;" text="05:00" textFill="WHITE" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" layoutX="110.0" layoutY="140.0" prefHeight="80.0" prefWidth="250.0" spacing="25.0" AnchorPane.bottomAnchor="140.0" AnchorPane.leftAnchor="110.0" AnchorPane.rightAnchor="110.0" AnchorPane.topAnchor="140.0">
+                           <children>
+                              <Button style="-fx-background-color: transparent; -fx-text-fill: white; -fx-font-size: 18px;" text="⏮" />
+                              <Button maxHeight="50.0" maxWidth="50.0" minHeight="50.0" minWidth="50.0" style="-fx-background-color: white; -fx-background-radius: 50; -fx-text-fill: black; -fx-font-size: 16px; -fx-alignment: center; -fx-padding: 0 0 0 4;" text="▶" />
+                              <Button style="-fx-background-color: transparent; -fx-text-fill: white; -fx-font-size: 18px;" text="⏭" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" layoutX="100.0" layoutY="320.0" prefHeight="40.0" prefWidth="270.0" spacing="12.0" AnchorPane.bottomAnchor="15.0">
+                           <children>
+                              <Button maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" style="-fx-background-color: #2D3748; -fx-background-radius: 50; -fx-text-fill: white; -fx-font-size: 12px;" text="🎤" />
+                              <Button maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" style="-fx-background-color: #2D3748; -fx-background-radius: 50; -fx-text-fill: white; -fx-font-size: 12px;" text="📷" />
+                              <Button maxHeight="40.0" maxWidth="40.0" minHeight="40.0" minWidth="40.0" style="-fx-background-color: #E53E3E; -fx-background-radius: 50; -fx-text-fill: white; -fx-font-size: 16px;" text="🛑" />
+                              <Button maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" style="-fx-background-color: #2D3748; -fx-background-radius: 50; -fx-text-fill: white; -fx-font-size: 12px;" text="👥" />
+                              <Button maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" style="-fx-background-color: #2D3748; -fx-background-radius: 50; -fx-text-fill: white; -fx-font-size: 12px;" text="⚙" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </AnchorPane>
+               </children>
+            </VBox>
+            <VBox prefHeight="550.0" prefWidth="240.0" style="-fx-background-color: #161920; -fx-padding: 15 10 15 10;">
+               <children>
+                  <HBox alignment="CENTER_LEFT" prefHeight="35.0" prefWidth="220.0" spacing="5.0">
+                     <children>
+                        <Label style="-fx-font-weight: bold; -fx-font-size: 13px;" text="Group C..." textFill="WHITE" />
+                        <Region HBox.hgrow="ALWAYS" />
+                        <Button prefHeight="22.0" style="-fx-background-color: #1A2321; -fx-text-fill: #4ADE80; -fx-font-size: 10px; -fx-background-radius: 4;" text="Messag..." />
+                        <Button prefHeight="22.0" style="-fx-background-color: transparent; -fx-text-fill: #718096; -fx-font-size: 10px;" text="Participa..." />
+                     </children>
+                  </HBox>
+                  <ScrollPane fitToWidth="true" hbarPolicy="NEVER" prefHeight="420.0" prefWidth="220.0" style="-fx-background-color: transparent; -fx-background: transparent;" vbarPolicy="AS_NEEDED" VBox.vgrow="ALWAYS">
+                     <content>
+                        <VBox prefWidth="210.0" spacing="15.0" style="-fx-padding: 10 0 10 0;">
+                           <children>
+                              <HBox alignment="TOP_LEFT" spacing="8.0">
+                                 <children>
+                                    <ImageView fitHeight="24.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true">
+                                       <clip>
+                                          <Circle centerX="12.0" centerY="12.0" radius="12.0" />
+                                       </clip>
+                                       <image>
+                                          <Image url="@../Imagenes/Roberto.png" />
+                                       </image>
+                                    </ImageView>
+                                    <Label prefWidth="150.0" style="-fx-background-color: #222632; -fx-text-fill: #E2E8F0; -fx-background-radius: 0 10 10 10; -fx-padding: 8; -fx-font-size: 11px;" text="Hello everyone, how are you?" wrapText="true" />
+                                 </children>
+                              </HBox>
+                              <HBox alignment="TOP_LEFT" spacing="8.0">
+                                 <children>
+                                    <ImageView fitHeight="24.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true">
+                                       <clip>
+                                          <Circle centerX="12.0" centerY="12.0" radius="12.0" />
+                                       </clip>
+                                    </ImageView>
+                                    <Label prefWidth="140.0" style="-fx-background-color: #222632; -fx-text-fill: #E2E8F0; -fx-background-radius: 0 10 10 10; -fx-padding: 8; -fx-font-size: 11px;" text="Hello, how are you all?" wrapText="true" />
+                                 </children>
+                              </HBox>
+                              <HBox alignment="TOP_RIGHT">
+                                 <children>
+                                    <Label style="-fx-background-color: #DD6B20; -fx-text-fill: white; -fx-background-radius: 10 0 10 10; -fx-padding: 8; -fx-font-size: 11px;" text="Fine" />
+                                 </children>
+                              </HBox>
+                              <HBox alignment="TOP_RIGHT">
+                                 <children>
+                                    <Label style="-fx-background-color: #DD6B20; -fx-text-fill: white; -fx-background-radius: 10 0 10 10; -fx-padding: 8; -fx-font-size: 11px;" text="How are you all?" />
+                                 </children>
+                              </HBox>
+                           </children>
+                        </VBox>
+                     </content>
+                  </ScrollPane>
+                  <HBox alignment="CENTER" prefHeight="40.0" prefWidth="220.0" spacing="5.0">
+                     <children>
+                        <TextField prefHeight="30.0" prefWidth="185.0" promptText="Write your message..." style="-fx-background-color: #1E222B; -fx-text-fill: white; -fx-prompt-text-fill: #4A5568; -fx-background-radius: 15; -fx-font-size: 11px; -fx-padding: 0 10 0 10;" HBox.hgrow="ALWAYS" />
+                        <Button maxHeight="28.0" maxWidth="28.0" minHeight="28.0" minWidth="28.0" style="-fx-background-color: #0D9488; -fx-background-radius: 50; -fx-text-fill: white; -fx-font-size: 11px;" text="🚀" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

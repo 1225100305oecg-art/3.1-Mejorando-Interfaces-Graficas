@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<AnchorPane prefHeight="550.0" prefWidth="800.0" style="-fx-background-color: linear-gradient(to bottom right, #1A2639, #111722, #2D2219);" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <VBox alignment="CENTER" prefHeight="550.0" prefWidth="800.0" spacing="40.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <VBox alignment="CENTER" spacing="10.0">
+               <children>
+                  <StackPane maxHeight="120.0" maxWidth="120.0" minHeight="120.0" minWidth="120.0" style="-fx-background-color: white; -fx-background-radius: 4;">
+                     <children>
+                        <Label style="-fx-font-size: 64px;" text="👤" textFill="#A0AEC0" />
+                     </children>
+                  </StackPane>
+                  <Label style="-fx-font-size: 24px; -fx-font-weight: bold;" text="Username" textFill="WHITE" />
+                  <Label style="-fx-font-size: 14px;" text="mobile" textFill="#A0AEC0" />
+               </children>
+            </VBox>
+            <HBox alignment="CENTER" spacing="120.0">
+               <children>
+                  <VBox alignment="CENTER" spacing="8.0">
+                     <children>
+                        <Button maxHeight="40.0" maxWidth="40.0" minHeight="40.0" minWidth="40.0" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-font-size: 18px;" text="⏰" />
+                        <Label style="-fx-font-size: 11px;" text="Remind me" textFill="#CBD5E0" />
+                     </children>
+                  </VBox>
+                  <VBox alignment="CENTER" spacing="8.0">
+                     <children>
+                        <Button maxHeight="40.0" maxWidth="40.0" minHeight="40.0" minWidth="40.0" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-font-size: 18px;" text="💬" />
+                        <Label style="-fx-font-size: 11px;" text="message" textFill="#CBD5E0" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" spacing="100.0">
+               <children>
+                  <VBox alignment="CENTER" spacing="8.0">
+                     <children>
+                        <Button maxHeight="50.0" maxWidth="50.0" minHeight="50.0" minWidth="50.0" style="-fx-background-color: #E53E3E; -fx-background-radius: 50; -fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;" text="📞" styleClass="decline-btn" />
+                        <Label style="-fx-font-size: 11px;" text="Decline" textFill="#CBD5E0" />
+                     </children>
+                  </VBox>
+                  <VBox alignment="CENTER" spacing="8.0">
+                     <children>
+                        <Button maxHeight="50.0" maxWidth="50.0" minHeight="50.0" minWidth="50.0" style="-fx-background-color: #38A169; -fx-background-radius: 50; -fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;" text="📞" styleClass="accept-btn" />
+                        <Label style="-fx-font-size: 11px;" text="Accept" textFill="#CBD5E0" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
